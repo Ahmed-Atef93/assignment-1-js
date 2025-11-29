@@ -1,0 +1,102 @@
+     body {
+            font-family: Arial, sans-serif;
+            background:linear-gradient( rgba(0, 255, 162, 0.715), rgba(12, 74, 175, 0.874), rgba(25, 25, 194, 0.605));
+            padding:20px;
+            direction: ltr;
+        }
+
+        h2, h3 {
+            font-weight: bold;
+            text-align:center;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        }
+
+        #Product-form-container {
+            width: 400px;
+            margin: 20px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+        }
+
+        #Product-form input,
+        #Product-form textarea {
+            width:100%;
+            padding:10px;
+            margin:10px 0;
+            border:1px solid #aaa;
+            border-radius:5px;
+        }
+
+        #Addbtn {
+            width:100%;
+            padding:12px;
+            background:#007bff;
+            border:none;
+            border-radius:5px;
+            color:white;
+            font-size:16px;
+            cursor:pointer;
+        }
+
+        #Addbtn:hover {
+            background:#0056b3;
+        }
+
+        #cards {
+            margin-top:30px;
+            display:flex;
+            flex-wrap: wrap;
+            gap:20px;
+            justify-content:center;
+        }
+
+        .card {
+            width:250px;
+            background:white;
+            padding:15px;
+            border-radius:10px;
+            box-shadow:0 0 10px #ccc;
+            text-align:center;
+        }
+
+        .card img {
+            width:100%;
+            height:200px;
+            object-fit:cover;
+            border-radius:10px;
+        }
+
+        .deleteBtn {
+            margin-top:10px;
+            padding:8px 12px;
+            background:red;
+            color:white;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        .editBtn{
+            margin-top:10px;
+            padding:8px 12px;
+            background:red;
+            color:white;
+            border:none;
+            border-radius:5px;
+            cursor:pointer;
+        }
+
+        #Updatebtn{
+            width:100%;
+            padding:12px;
+            background:#007bff;
+            border-radius: 4px;
+            border: none;
+            color:white;
+            font-size:16px;
+            cursor:pointer;
+            margin-top: 4px;
+        }
+      
